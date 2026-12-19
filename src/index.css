@@ -1,0 +1,23 @@
+
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #102B46;
+  --color-accent: #087F7A;
+  --color-page: #F7F9FB;
+  --color-surface: #FFFFFF;
+  --color-body: #243746;
+  --color-muted: #64748B;
+  --color-border: #E2E8F0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #F7F9FB;
+  color: #243746;
+  font-family: Arial, sans-serif;
+}
