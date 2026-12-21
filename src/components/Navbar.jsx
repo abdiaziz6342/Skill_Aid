@@ -16,7 +16,7 @@ function Navbar() {
   ];
 
   return (
-    <nav className="bg-brand text-white">
+    <nav className="bg-brand text-white sticky top-0 z-40">
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
 
         <Link to="/" className="text-2xl font-bold">
